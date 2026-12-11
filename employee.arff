@@ -1,0 +1,11 @@
+@relation employee.arff
+@attribute age {26,28,30,32,34}
+@attribute salary {18k,20k,22k,24k,26k}
+@attribute performance {good, avg, poor}
+@data
+26,18k,good
+28,20k,avg
+30,22k,poor
+32,24k,avg
+34,26k,good
+28,20k,avg
